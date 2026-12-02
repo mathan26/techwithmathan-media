@@ -1,0 +1,5 @@
+# <file> <delete-after date, YYYY-MM-DD (UTC)>
+# The daily cleanup removes a file once its date has passed, then squashes history so the repo stays small.
+# Set the date to at least one day after the post's scheduled publish time.
+v/ep01-what-is-a-linked-list.mp4 2026-12-03
+v/ep02-linked-list-in-code.mp4 2026-12-04
