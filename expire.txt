@@ -7,3 +7,7 @@ v/ep03-insert-delete-in-code.mp4 2026-12-06
 v/sd03-bookmyshow-system-design.mp4 2026-12-05
 v/sd04-uber-driver-matching.mp4 2026-12-20
 v/sd05-whatsapp-message-delivery.mp4 2026-12-20
+v/ep04-fast-slow-pointers.mp4 2026-12-08
+v/ep05-doubly-linked-list.mp4 2026-12-09
+v/lc206-reverse-linked-list.mp4 2026-12-10
+v/lc021-merge-two-sorted-lists.mp4 2026-12-11
