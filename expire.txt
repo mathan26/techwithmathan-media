@@ -11,3 +11,12 @@ v/ep04-fast-slow-pointers.mp4 2026-12-08
 v/ep05-doubly-linked-list.mp4 2026-12-09
 v/lc206-reverse-linked-list.mp4 2026-12-10
 v/lc021-merge-two-sorted-lists.mp4 2026-12-11
+v/lc141-linked-list-cycle.mp4 2026-12-12
+v/lc143-reorder-list.mp4 2026-12-13
+v/lc019-remove-nth-node-from-end.mp4 2026-12-14
+v/lc138-copy-list-random-pointer.mp4 2026-12-15
+v/lc002-add-two-numbers.mp4 2026-12-16
+v/lc287-find-duplicate-number.mp4 2026-12-17
+v/lc146-lru-cache.mp4 2026-12-18
+v/lc023-merge-k-sorted-lists.mp4 2026-12-19
+v/lc025-reverse-nodes-k-group.mp4 2026-12-20
